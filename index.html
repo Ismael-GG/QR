@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Contacto a QR</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+<body>
+
+<div class="container">
+    <h2>Registro de Contacto</h2>
+    <form id="contactForm">
+        <div class="form-group">
+            <label for="nombres">Nombres</label>
+            <input type="text" id="nombres" placeholder="Ej. Juan" required>
+        </div>
+        <div class="form-group">
+            <label for="apellidos">Apellidos</label>
+            <input type="text" id="apellidos" placeholder="Ej. Pérez" required>
+        </div>
+        <div class="form-group">
+            <label for="telefono">Teléfono Móvil</label>
+            <input type="tel" id="telefono" placeholder="Ej. +1 809 555 0000" required>
+        </div>
+        <div class="form-group">
+            <label for="correo">Correo Electrónico</label>
+            <input type="email" id="correo" placeholder="Ej. juan@correo.com">
+        </div>
+        <div class="form-group">
+            <label for="empresa">Empresa / Organización</label>
+            <input type="text" id="empresa" placeholder="Ej. Mi Empresa S.R.L.">
+        </div>
+        
+        <button type="button" class="btn" onclick="generarVCardQR()">Generar Código QR</button>
+    </form>
+
+    <div id="qr-container">
+        <div id="qrcode"></div>
+    </div>
+</div>
+
+<script src="script.js">
+    
+</script>
+
+</body>
+</html>
